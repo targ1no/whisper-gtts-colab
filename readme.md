@@ -23,19 +23,19 @@ Instale todas com:
 pip install -r requirements.txt
 ```
 
-## ▶️ Como usar
+## Como usar
 
 - Abra o notebook **`notebook.ipynb`** no Google Colab.  
 - Faça upload de um arquivo de áudio.  
 - Execute as células para transcrever e ouvir a versão robotizada.  
 
-## 📂 Estrutura
+## Estrutura
 
 - **`notebook.ipynb`**: código principal  
 - **`requirements.txt`**: lista de dependências  
 - **`exemplos/`**: áudios de teste (opcional)  
 
-## ✨ Próximos passos
+## Próximos passos
 
 - Adicionar tradução automática da transcrição  
 - Criar interface simples para escolher idioma de entrada/saída  
